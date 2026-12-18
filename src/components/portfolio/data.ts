@@ -72,14 +72,14 @@ export const projects: {
     title: "Amazon Clone",
     description: "An e-commerce website clone inspired by Amazon.",
     label: "E-commerce",
-    href: "https://aayushimalik202-afk.github.io/Amazon---/",
+    href: "https://amazonclone-lime-two.vercel.app",
     icon: Monitor,
   },
   {
     title: "Fake URL Detector",
     description: "An application focused on identifying potentially suspicious URLs.",
     label: "URL safety",
-    href: "https://aayushimalik202-afk.github.io/Fake_URL-Detector/",
+    href: "https://fakeurl-detector.vercel.app",
     icon: ShieldCheck,
   },
 ];
