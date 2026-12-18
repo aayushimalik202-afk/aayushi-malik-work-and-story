@@ -442,7 +442,6 @@ function ProjectsSection() {
         />
         <div className="projects-grid">
           {projects.map((project, index) => {
-            const Icon = project.icon;
             return (
               <a
                 className="project-card surface-card"
@@ -452,8 +451,14 @@ function ProjectsSection() {
                 target="_blank"
               >
                 <div className={`project-art project-art-${index + 1}`}>
-                  <div className="project-art-grid" />
-                  <div className="project-art-icon"><Icon aria-hidden="true" size={34} strokeWidth={1.35} /></div>
+                  <img
+                    alt={project.imageAlt}
+                    className="relative z-1 h-full w-full rounded-lg object-cover"
+                    height={800}
+                    loading="lazy"
+                    src={project.image}
+                    width={1200}
+                  />
                   <span className="project-art-index">PROJECT / 0{index + 1}</span>
                 </div>
                 <div className="project-card-body">

@@ -10,13 +10,15 @@ import {
   Linkedin,
   Mic2,
   Monitor,
-  ShieldCheck,
   Sparkles,
   Target,
   UsersRound,
-  Volume2,
   type LucideIcon,
 } from "lucide-react";
+
+import laptopPadlockPhoto from "@/assets/projects/laptop-padlock.jpg.asset.json";
+import onlineShoppingPhoto from "@/assets/projects/online-shopping.jpg.asset.json";
+import podcastMicrophonesPhoto from "@/assets/projects/podcast-microphones.jpg.asset.json";
 
 export const navigation = [
   { id: "home", label: "Home" },
@@ -59,28 +61,32 @@ export const projects: {
   description: string;
   label: string;
   href: string;
-  icon: LucideIcon;
+  image: string;
+  imageAlt: string;
 }[] = [
   {
     title: "Fluent Voice Garden",
     description: "A voice-focused application project.",
     label: "Voice application",
     href: "https://fluent-voice-garden.vercel.app",
-    icon: Volume2,
+    image: podcastMicrophonesPhoto.url,
+    imageAlt: "Two studio microphones on boom arms in a podcast studio",
   },
   {
     title: "Amazon Clone",
     description: "An e-commerce website clone inspired by Amazon.",
     label: "E-commerce",
     href: "https://amazonclone-lime-two.vercel.app",
-    icon: Monitor,
+    image: onlineShoppingPhoto.url,
+    imageAlt: "Person holding a payment card while shopping online on a laptop",
   },
   {
     title: "Fake URL Detector",
     description: "An application focused on identifying potentially suspicious URLs.",
     label: "URL safety",
     href: "https://fakeurl-detector.vercel.app",
-    icon: ShieldCheck,
+    image: laptopPadlockPhoto.url,
+    imageAlt: "Padlock resting on a laptop keyboard",
   },
 ];
 
