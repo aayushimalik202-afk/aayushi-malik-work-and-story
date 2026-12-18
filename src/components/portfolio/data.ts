@@ -65,7 +65,7 @@ export const projects: {
     title: "Fluent Voice Garden",
     description: "A voice-focused application project.",
     label: "Voice application",
-    href: "https://aayushimalik202-afk.github.io/fluent-voice-garden/",
+    href: "https://fluent-voice-garden.vercel.app",
     icon: Volume2,
   },
   {
