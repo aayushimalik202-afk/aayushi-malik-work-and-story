@@ -263,12 +263,13 @@
 .profile-photo-slot::after { height: 195px; width: 195px; }
 .profile-photo-glow { align-items: center; background: radial-gradient(circle, color-mix(in oklab, var(--soft-violet) 15%, transparent), transparent 74%); color: color-mix(in oklab, var(--soft-violet) 90%, white); display: flex; height: 108px; justify-content: center; position: relative; width: 108px; z-index: 1; }
 .photo-slot-label { background: color-mix(in oklab, var(--background) 75%, transparent); border: 1px solid color-mix(in oklab, var(--soft-violet) 22%, transparent); border-radius: 999px; color: var(--text-soft); font-size: 0.61rem; letter-spacing: 0.03em; margin-top: 5px; padding: 6px 9px; position: relative; z-index: 1; }
+.profile-photo-image { display: block; height: 100%; inset: 0; object-fit: cover; object-position: 50% 22%; position: absolute; width: 100%; z-index: 1; }
 .profile-card-caption { align-items: center; display: flex; justify-content: space-between; padding: 14px 5px 3px; }
 .profile-card-caption > div { display: grid; gap: 4px; }
 .profile-card-caption strong { font-size: 0.91rem; }
 .profile-card-caption > div > span { color: var(--muted-foreground); font-size: 0.7rem; }
 .caption-sparkle { align-items: center; background: color-mix(in oklab, var(--electric-purple) 18%, transparent); border: 1px solid color-mix(in oklab, var(--soft-violet) 18%, transparent); border-radius: 10px; color: var(--soft-violet); display: flex; height: 36px; justify-content: center; width: 36px; }
-.code-window { animation: float-code 8s ease-in-out infinite; background: color-mix(in oklab, var(--surface-deep) 92%, transparent); border: 1px solid color-mix(in oklab, var(--soft-violet) 25%, transparent); border-radius: 13px; box-shadow: 0 20px 55px -32px oklch(0.04 0.02 297 / 0.95); left: -1%; overflow: hidden; padding-bottom: 12px; position: absolute; top: 14%; transform: rotate(4deg); width: 280px; z-index: 3; }
+.code-window { animation: float-code 8s ease-in-out infinite; background: color-mix(in oklab, var(--surface-deep) 92%, transparent); border: 1px solid color-mix(in oklab, var(--soft-violet) 25%, transparent); border-radius: 13px; box-shadow: 0 20px 55px -32px oklch(0.04 0.02 297 / 0.95); left: -1%; overflow: hidden; padding-bottom: 12px; position: absolute; top: 14%; transform: rotate(4deg); width: 280px; z-index: 1; }
 .code-window-top { align-items: center; background: color-mix(in oklab, var(--card) 83%, transparent); border-bottom: 1px solid var(--border); display: flex; gap: 5px; height: 34px; padding-inline: 11px; }
 .code-window-top > span { background: color-mix(in oklab, var(--soft-violet) 50%, var(--muted)); border-radius: 50%; height: 6px; width: 6px; }
 .code-window-top small { color: var(--muted-foreground); font-size: 0.57rem; margin-left: auto; }

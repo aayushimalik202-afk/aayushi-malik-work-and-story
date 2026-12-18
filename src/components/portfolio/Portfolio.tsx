@@ -12,7 +12,6 @@ import {
   Menu,
   MessageSquareText,
   Sparkles,
-  UserRound,
   X,
   Code2,
 } from "lucide-react";
@@ -36,6 +35,7 @@ import aiDataEngineeringAnalystAsset from "@/assets/certificates/ai-data-enginee
 import aiDevopsAnalystAsset from "@/assets/certificates/ai-devops-analyst.jpeg.asset.json";
 import algorithmOdysseyAsset from "@/assets/certificates/algorithm-odyssey.jpeg.asset.json";
 import artificialIntelligenceAsset from "@/assets/certificates/artificial-intelligence.jpeg.asset.json";
+import heroPortraitAsset from "@/assets/aayushi-portrait.jpeg.asset.json";
 import binaryHacksAsset from "@/assets/certificates/binary-hacks-4.jpeg.asset.json";
 import chatgptAiQuizAsset from "@/assets/certificates/chatgpt-ai-quiz.jpeg.asset.json";
 import cybersecurityAsset from "@/assets/certificates/cybersecurity-101.jpeg.asset.json";
@@ -226,15 +226,22 @@ function HeroSection() {
           </div>
         </div>
 
-        <div aria-label="Abstract developer portrait illustration" className="hero-visual" role="img">
+        <div className="hero-visual">
           <div className="visual-orbit visual-orbit-one" />
           <div className="visual-orbit visual-orbit-two" />
           <div className="visual-spark visual-spark-one">✦</div>
           <div className="visual-spark visual-spark-two">✧</div>
           <div className="profile-card-float">
             <div className="profile-photo-slot">
-              <div className="profile-photo-glow"><UserRound aria-hidden="true" size={54} strokeWidth={1.2} /></div>
-              <span className="photo-slot-label">Portrait can be added here</span>
+              <img
+                alt="Aayushi Malik"
+                className="profile-photo-image"
+                fetchPriority="high"
+                height={1600}
+                loading="eager"
+                src={heroPortraitAsset.url}
+                width={900}
+              />
             </div>
             <div className="profile-card-caption">
               <div><strong>Aayushi Malik</strong><span>AI &amp; ML · Developer</span></div>
