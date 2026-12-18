@@ -129,6 +129,7 @@ export const certifications = [
   "Algorithm Odyssey",
   "ChatGPT AI Quiz",
   "English Debate Competition",
+  "Binary Hacks 4.0 – Certificate of Appreciation",
 ];
 
 export const services: { title: string; description: string; icon: LucideIcon }[] = [

@@ -36,6 +36,7 @@ import aiDataEngineeringAnalystAsset from "@/assets/certificates/ai-data-enginee
 import aiDevopsAnalystAsset from "@/assets/certificates/ai-devops-analyst.jpeg.asset.json";
 import algorithmOdysseyAsset from "@/assets/certificates/algorithm-odyssey.jpeg.asset.json";
 import artificialIntelligenceAsset from "@/assets/certificates/artificial-intelligence.jpeg.asset.json";
+import binaryHacksAsset from "@/assets/certificates/binary-hacks-4.jpeg.asset.json";
 import chatgptAiQuizAsset from "@/assets/certificates/chatgpt-ai-quiz.jpeg.asset.json";
 import cybersecurityAsset from "@/assets/certificates/cybersecurity-101.jpeg.asset.json";
 import englishDebateCompetitionAsset from "@/assets/certificates/english-debate-competition.jpeg.asset.json";
@@ -67,6 +68,7 @@ const certificateImages: Record<string, { src: string; width: number; height: nu
   "Algorithm Odyssey": { src: algorithmOdysseyAsset.url, width: 1536, height: 1086 },
   "ChatGPT AI Quiz": { src: chatgptAiQuizAsset.url, width: 1600, height: 1093 },
   "English Debate Competition": { src: englishDebateCompetitionAsset.url, width: 1600, height: 1128 },
+  "Binary Hacks 4.0 – Certificate of Appreciation": { src: binaryHacksAsset.url, width: 1600, height: 1165 },
 };
 
 const featuredImages = {
