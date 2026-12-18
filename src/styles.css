@@ -374,7 +374,7 @@
 .project-card p { color: var(--muted-foreground); font-size: 0.77rem; line-height: 1.6; margin: 0; min-height: 39px; }
 .project-live-button { margin-top: 15px; }
 
-.featured-grid { display: grid; gap: 18px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.featured-grid { align-items: stretch; display: grid; gap: 18px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .featured-card { border-radius: 17px; color: var(--foreground); cursor: pointer; display: flex; flex-direction: column; font: inherit; height: 100%; min-width: 0; overflow: hidden; padding: 0; text-align: left; transition: border-color 200ms ease, transform 200ms ease; width: 100%; }
 .featured-card:hover { border-color: color-mix(in oklab, var(--lavender) 52%, var(--border)); transform: translateY(-4px); }
 .featured-photo-frame { aspect-ratio: 16 / 9; background: var(--surface-deep); display: block; overflow: hidden; width: 100%; }
@@ -402,6 +402,8 @@
 .certificate-art::after { height: 67%; width: 67%; }
 .certificate-art-1 { background: linear-gradient(140deg, color-mix(in oklab, var(--electric-purple) 15%, var(--card)), color-mix(in oklab, var(--surface-deep) 97%, var(--lavender))); }
 .certificate-art-2 { background: linear-gradient(140deg, color-mix(in oklab, var(--soft-violet) 13%, var(--card)), color-mix(in oklab, var(--surface-deep) 96%, var(--electric-purple))); }
+.certificate-art-light { background: white; }
+.certificate-art-light::before, .certificate-art-light::after { display: none; }
 .certificate-art-3 { background: linear-gradient(140deg, color-mix(in oklab, var(--lavender) 10%, var(--card)), color-mix(in oklab, var(--surface-deep) 93%, var(--soft-violet))); }
 .certificate-art svg, .certificate-art > span:not(.certificate-glow) { position: relative; z-index: 1; }
 .certificate-art > span:not(.certificate-glow) { color: var(--text-soft); font-size: 0.54rem; text-align: center; }
@@ -567,10 +569,6 @@
   .footer-main { gap: 30px; grid-template-columns: 1fr 1fr; padding-bottom: 32px; padding-top: 40px; }
   .footer-brand-block { grid-column: 1 / -1; }
   .footer-bottom { align-items: flex-start; flex-direction: column; gap: 8px; }
-}
-
-@media (min-width: 931px) {
-  .featured-card:nth-child(4):last-child { grid-column: 2; }
 }
 
 @media (max-width: 390px) {

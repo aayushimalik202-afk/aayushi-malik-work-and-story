@@ -559,7 +559,7 @@ function CertificationsSection() {
 
             return (
               <article className="certification-card surface-card" key={certification}>
-                <div className={`certificate-art certificate-art-${index % 4}`}>
+                <div className={`certificate-art certificate-art-${index % 4}${certification === "English Debate Competition" ? " certificate-art-light" : ""}`}>
                   <a
                     aria-label={`View ${certification} certificate full size`}
                     className="certificate-image-link"
